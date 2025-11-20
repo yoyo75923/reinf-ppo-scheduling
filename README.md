@@ -3,7 +3,7 @@
 ## Introduction
 
 Hello,this is our project for the os course(MA3105)
-Aryama
+GLY Satvik, Siddhartha reddy, Pravesh Tiwari,Aryaman,Harsh Upadhayay
 
 To replicate results, the following steps are detailed below:
 1) Environment setup
